@@ -1,0 +1,79 @@
+fit_on,kind,name,value
+published,threshold,impulse_ext_ratio[0],0.0053
+published,threshold,impulse_ext_ratio[1],0.0205
+published,threshold,impulse_ext_ratio[2],0.045
+published,threshold,blur_ratio[0],0.078
+published,threshold,blur_ratio[1],0.338
+published,threshold,blur_ratio[2],0.717
+published,threshold,noise_sigma[0],6.16
+published,threshold,noise_sigma[1],12.5
+published,threshold,noise_sigma[2],22.14
+published,threshold,dyn_range[0],175.5
+published,threshold,dyn_range[1],122.5
+published,threshold,dyn_range[2],77
+published,rule,gaussian_blur L1–3,Unsharp mask amount=1
+published,rule,gaussian_noise L1,Bilateral sigma_color=50
+published,rule,gaussian_noise L2–3,Bilateral sigma_color=150
+published,rule,low_contrast L1–2,CLAHE clip_limit=1
+published,rule,low_contrast L3,CLAHE clip_limit=4
+published,rule,salt_pepper L1–3,Medyan ksize=3
+published,fixed_config,best_single_config,Medyan ksize=3
+train_all,threshold,impulse_ext_ratio[0],0.005305
+train_all,threshold,impulse_ext_ratio[1],0.020515
+train_all,threshold,impulse_ext_ratio[2],0.044955
+train_all,threshold,blur_ratio[0],0.078105
+train_all,threshold,blur_ratio[1],0.338205
+train_all,threshold,blur_ratio[2],0.71718
+train_all,threshold,noise_sigma[0],6.16065
+train_all,threshold,noise_sigma[1],12.5049
+train_all,threshold,noise_sigma[2],22.1444
+train_all,threshold,dyn_range[0],175.5
+train_all,threshold,dyn_range[1],122.5
+train_all,threshold,dyn_range[2],77
+train_all,rule,gaussian_blur L1–3,Unsharp mask amount=1
+train_all,rule,gaussian_noise L1,Bilateral sigma_color=50
+train_all,rule,gaussian_noise L2–3,Bilateral sigma_color=150
+train_all,rule,low_contrast L1–2,CLAHE clip_limit=1
+train_all,rule,low_contrast L3,CLAHE clip_limit=4
+train_all,rule,salt_pepper L1–3,Medyan ksize=3
+train_all,fixed_config,best_single_config,Medyan ksize=3
+train_A,threshold,impulse_ext_ratio[0],0.00534
+train_A,threshold,impulse_ext_ratio[1],0.021095
+train_A,threshold,impulse_ext_ratio[2],0.04638
+train_A,threshold,blur_ratio[0],0.08338
+train_A,threshold,blur_ratio[1],0.35257
+train_A,threshold,blur_ratio[2],0.724125
+train_A,threshold,noise_sigma[0],5.85681
+train_A,threshold,noise_sigma[1],12.561
+train_A,threshold,noise_sigma[2],23.9063
+train_A,threshold,dyn_range[0],164
+train_A,threshold,dyn_range[1],117.5
+train_A,threshold,dyn_range[2],76.5
+train_A,rule,gaussian_blur L1–3,Unsharp mask amount=1
+train_A,rule,gaussian_noise L1,Bilateral sigma_color=50
+train_A,rule,gaussian_noise L2–3,Bilateral sigma_color=150
+train_A,rule,low_contrast L1–2,CLAHE clip_limit=1
+train_A,rule,low_contrast L3,CLAHE clip_limit=4
+train_A,rule,salt_pepper L1–3,Medyan ksize=3
+train_A,fixed_config,best_single_config,Medyan ksize=3
+train_A,split,images,kodim03 kodim04 kodim05 kodim07 kodim09 kodim11 kodim12 kodim19 kodim21 kodim22 kodim23 kodim24
+train_B,threshold,impulse_ext_ratio[0],0.005305
+train_B,threshold,impulse_ext_ratio[1],0.020515
+train_B,threshold,impulse_ext_ratio[2],0.044655
+train_B,threshold,blur_ratio[0],0.071315
+train_B,threshold,blur_ratio[1],0.325815
+train_B,threshold,blur_ratio[2],0.71718
+train_B,threshold,noise_sigma[0],6.16065
+train_B,threshold,noise_sigma[1],12.5049
+train_B,threshold,noise_sigma[2],22.1444
+train_B,threshold,dyn_range[0],176.5
+train_B,threshold,dyn_range[1],124.5
+train_B,threshold,dyn_range[2],77
+train_B,rule,gaussian_blur L1–3,Unsharp mask amount=1
+train_B,rule,gaussian_noise L1,Bilateral sigma_color=25
+train_B,rule,gaussian_noise L2–3,Bilateral sigma_color=150
+train_B,rule,low_contrast L1–2,CLAHE clip_limit=1
+train_B,rule,low_contrast L3,CLAHE clip_limit=4
+train_B,rule,salt_pepper L1–3,Medyan ksize=3
+train_B,fixed_config,best_single_config,Medyan ksize=3
+train_B,split,images,kodim01 kodim02 kodim06 kodim08 kodim10 kodim13 kodim14 kodim15 kodim16 kodim17 kodim18 kodim20

@@ -1,0 +1,11 @@
+# Kodun doğrudan kullandığı 9 paket, sürüm aralıklı. requirements.txt (52 sabit paket) çalışmazsa bunu kullanın.
+# Alt sınırlar önerilen asgari sürümlerdir; yalnızca Python 3.13 + en yeni sürümlerle denendi.
+numpy>=2.0
+pandas>=2.2
+opencv-python>=4.9
+scikit-image>=0.22
+matplotlib>=3.8
+streamlit>=1.40
+altair>=5.0
+pyarrow>=15
+pytest>=8.0

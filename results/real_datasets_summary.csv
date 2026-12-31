@@ -1,0 +1,8 @@
+mode,dataset,n_pairs,n_ok,n_error,type_accuracy,type_accuracy_ci_low,type_accuracy_ci_high,predicted,mean_psnr_degraded,mean_psnr_recipe,mean_psnr_fixed_median3,mean_gain_recipe,mean_gain_fixed_median3,mean_ssim_degraded,mean_ssim_recipe,mean_ssim_fixed_median3,share_recipe_improved,share_recipe_worse,share_recipe_untouched,reference_diagnosed_clean
+resize,lol,15,15,0,1.00000,0.79611,1.00000,low_contrast:15,7.77333,10.04139,7.76149,2.26806,-0.01183,0.19140,0.42134,0.18473,1.00000,0.00000,0.00000,0.46667
+resize,blur,15,15,0,0.66667,0.41713,0.84824,gaussian_blur:10 clean:5,28.29109,28.14508,26.76692,-0.14601,-1.52417,0.86033,0.86212,0.83597,0.20000,0.40000,0.33333,1.00000
+resize,noise,15,15,0,0.73333,0.48049,0.89103,gaussian_noise:11 low_contrast:4,37.02762,33.19813,36.80740,-3.82950,-0.22022,0.89330,0.90976,0.92612,0.53333,0.46667,0.00000,0.20000
+resize,ALL,45,45,0,0.80000,0.66177,0.89104,low_contrast:19 gaussian_noise:11 gaussian_blur:10 clean:5,24.36401,23.79487,23.77860,-0.56915,-0.58541,0.64834,0.73107,0.64894,0.57778,0.28889,0.11111,0.55556
+crop,blur,15,15,0,0.93333,0.70183,0.98813,gaussian_blur:14 clean:1,27.34352,27.15956,26.76843,-0.18396,-0.57510,0.83372,0.83312,0.82308,0.40000,0.53333,0.06667,0.93333
+crop,noise,15,15,0,0.93333,0.70183,0.98813,gaussian_noise:14 gaussian_blur:1,29.57505,34.84996,32.81826,5.27491,3.24321,0.60822,0.85463,0.76731,0.93333,0.06667,0.00000,0.00000
+crop,ALL,30,30,0,0.93333,0.78676,0.98152,gaussian_blur:15 gaussian_noise:14 clean:1,28.45929,31.00476,29.79334,2.54547,1.33406,0.72097,0.84388,0.79519,0.66667,0.30000,0.03333,0.46667

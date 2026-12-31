@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#0e7c86"          # turkuaz: düğmeler, kaydırıcılar, vurgular
+backgroundColor = "#f4f9fa"       # çok açık turkuaz-beyaz sayfa zemini
+secondaryBackgroundColor = "#e3f1f3"
+textColor = "#12313a"             # koyu petrol mavisi: beyaz ve açık zeminde yüksek kontrast
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false           # ilk açılışta Streamlit'in e-posta sorusunu gösterme (başlatıcıda pencere takılmasın)

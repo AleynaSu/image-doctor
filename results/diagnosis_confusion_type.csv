@@ -1,0 +1,6 @@
+gerçek,clean,gaussian_noise,salt_pepper,gaussian_blur,low_contrast
+clean,19,1,0,0,4
+gaussian_noise,0,72,0,0,0
+salt_pepper,0,0,72,0,0
+gaussian_blur,0,0,0,72,0
+low_contrast,0,0,0,0,72

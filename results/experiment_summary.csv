@@ -1,0 +1,13 @@
+degradation,level,none_psnr,best_config,best_psnr,fixed_config,fixed_psnr,oracle_per_image_psnr,best_gain_db,fixed_gain_db,oracle_gain_db
+gaussian_noise,1,28.2361,Bilateral sigma_color=50,33.4725,Medyan ksize=3,28.9160,33.6784,5.2364,0.6799,5.4423
+gaussian_noise,2,20.4394,Bilateral sigma_color=100,28.4667,Medyan ksize=3,25.4478,28.4726,8.0273,5.0084,8.0332
+gaussian_noise,3,14.8665,Gauss sigma=2,23.7393,Medyan ksize=3,21.1512,24.2604,8.8728,6.2847,9.3939
+salt_pepper,1,22.1197,Medyan ksize=3,30.3056,Medyan ksize=3,30.3056,30.3984,8.1858,8.1858,8.2787
+salt_pepper,2,18.1480,Medyan ksize=3,29.9498,Medyan ksize=3,29.9498,29.9498,11.8018,11.8018,11.8018
+salt_pepper,3,15.1336,Medyan ksize=3,29.2418,Medyan ksize=3,29.2418,29.2418,14.1082,14.1082,14.1082
+gaussian_blur,1,28.8193,Unsharp mask amount=1,31.1753,Medyan ksize=3,27.9399,31.1753,2.3560,-0.8793,2.3560
+gaussian_blur,2,25.4331,Unsharp mask amount=2,26.7432,Medyan ksize=3,25.3329,26.7432,1.3101,-0.1001,1.3101
+gaussian_blur,3,23.2865,Unsharp mask amount=2,23.6164,Medyan ksize=3,23.2746,23.6164,0.3299,-0.0119,0.3299
+low_contrast,1,22.7634,CLAHE clip_limit=1,24.5250,Medyan ksize=3,21.8776,24.5569,1.7615,-0.8859,1.7934
+low_contrast,2,17.7310,CLAHE clip_limit=2,20.7722,Medyan ksize=3,17.4605,21.0811,3.0411,-0.2705,3.3501
+low_contrast,3,14.5521,CLAHE clip_limit=4,18.4256,Medyan ksize=3,14.4574,18.7628,3.8735,-0.0947,4.2107
